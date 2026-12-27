@@ -12,9 +12,7 @@ języku, który oferuje gra**, i stosuje się do ustawienia języka w grze.
 [English](README.html) · [Español](README.es.html) · [Français](README.fr.html) · [Deutsch](README.de.html) · [Italiano](README.it.html) · [Português (Brasil)](README.pt-BR.html) · **Polski** · [Türkçe](README.tr.html) · [Русский](README.ru.html) · [Українська](README.uk.html) · [日本語](README.ja.html) · [한국어](README.ko.html) · [简体中文](README.zh-CN.html) · [繁體中文](README.zh-TW.html) · [ไทย](README.th.html)
 <!-- /LANGS -->
 
-> **Stan: wczesna wersja testowa.** Menu, baza i pierwsze rozgrywki zostały przetestowane z modem. Dźwięki
-> walki i najnowsze elementy (ciągły dźwięk kuli, pomoc w łapaniu, filtry dźwięków) nie zostały jeszcze
-> dostrojone z udziałem graczy. Zgłaszaj, co działa, a co nie (zobacz [Zgłaszanie problemu](#reporting-a-problem)).
+> Zgłaszaj, co działa, a co nie (zobacz [Zgłaszanie problemu](#reporting-a-problem)).
 
 ## Spis treści
 
@@ -332,7 +330,6 @@ W walce kliknięcie prawej gałki otwiera mapę walki; w menu pauzy Widok i krzy
 - Własne teksty moda w językach innych niż angielski i hiszpański zostały przetłumaczone bez sprawdzenia przez
   rodzimego użytkownika języka. Poprawki są mile widziane. Nazwy z gry (budowle, kule, wrogowie, ulepszenia)
   zawsze pochodzą z oficjalnego tłumaczenia gry.
-- Głośność dźwięków, ich tempo i szerokość łapania nie zostały jeszcze dostrojone z udziałem graczy.
 
 ## Zgłaszanie problemu {#reporting-a-problem}
 

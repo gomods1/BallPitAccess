@@ -12,8 +12,6 @@ Mod **oyunun sunduğu tüm dilleri** konuşur ve oyunun dil ayarını izler.
 [English](README.html) · [Español](README.es.html) · [Français](README.fr.html) · [Deutsch](README.de.html) · [Italiano](README.it.html) · [Português (Brasil)](README.pt-BR.html) · [Polski](README.pl.html) · **Türkçe** · [Русский](README.ru.html) · [Українська](README.uk.html) · [日本語](README.ja.html) · [한국어](README.ko.html) · [简体中文](README.zh-CN.html) · [繁體中文](README.zh-TW.html) · [ไทย](README.th.html)
 <!-- /LANGS -->
 
-> **Durum: erken test sürümü.** Menüler, üs ve ilk turlar modla oynandı. Savaş sesleri ve en yeni
-> bölümler (sürekli top sesi, yakalama yardımı, ses filtreleri) henüz oyuncularla birlikte ayarlanmadı.
 > Lütfen neyin çalışıp neyin çalışmadığını bildir (bkz. [Sorun bildirme](#reporting-a-problem)).
 
 ## İçindekiler {#contents}
@@ -326,7 +324,6 @@ Savaşta sağ çubuğa basmak savaş haritasını açar; duraklatma menüsünde 
 - Modun kendi metinleri, İngilizce ve İspanyolca dışındaki dillerde (Türkçe dahil), henüz anadili olan
   biri tarafından gözden geçirilmeden çevrildi. Düzeltmeler memnuniyetle karşılanır. Oyundan gelen adlar
   (binalar, toplar, düşmanlar, geliştirmeler) her zaman oyunun kendi çevirisinden alınır.
-- Ses düzeyleri, hızları ve yakalama genişliği henüz oyuncularla birlikte ayarlanmadı.
 
 ## Sorun bildirme {#reporting-a-problem}
 

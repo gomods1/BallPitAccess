@@ -12,10 +12,7 @@ Versão 0.8.1, para a versão 1.308 do jogo, incluindo o DLC Bolalônia Elevada 
 [English](README.html) · [Español](README.es.html) · [Français](README.fr.html) · [Deutsch](README.de.html) · [Italiano](README.it.html) · **Português (Brasil)** · [Polski](README.pl.html) · [Türkçe](README.tr.html) · [Русский](README.ru.html) · [Українська](README.uk.html) · [日本語](README.ja.html) · [한국어](README.ko.html) · [简体中文](README.zh-CN.html) · [繁體中文](README.zh-TW.html) · [ไทย](README.th.html)
 <!-- /LANGS -->
 
-> **Situação: versão de teste inicial.** Os menus, a base e as primeiras partidas já foram jogados com o
-> mod. Os sons de batalha e as partes mais novas (som contínuo da esfera, assistência para pegar, filtros
-> de som) ainda não foram ajustados com jogadores. Por favor, conte o que funciona e o que não funciona
-> (veja [Relatar um problema](#reporting-a-problem)).
+> Por favor, conte o que funciona e o que não funciona (veja [Relatar um problema](#reporting-a-problem)).
 
 ## Conteúdo
 
@@ -337,8 +334,6 @@ Na batalha, clicar o analógico direito abre o mapa da batalha; no menu de pausa
 - Os textos do próprio mod em idiomas que não sejam inglês e espanhol foram traduzidos sem revisão de um
   falante nativo até agora, e isso vale também para o português. Correções são bem-vindas. Os nomes que
   vêm do jogo (edificações, esferas, inimigos, melhorias) sempre vêm da tradução do próprio jogo.
-- Os volumes, as frequências dos sons e a largura da área para pegar as esferas ainda não foram ajustados
-  com jogadores.
 
 ## Relatar um problema {#reporting-a-problem}
 

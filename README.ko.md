@@ -12,8 +12,6 @@
 [English](README.html) · [Español](README.es.html) · [Français](README.fr.html) · [Deutsch](README.de.html) · [Italiano](README.it.html) · [Português (Brasil)](README.pt-BR.html) · [Polski](README.pl.html) · [Türkçe](README.tr.html) · [Русский](README.ru.html) · [Українська](README.uk.html) · [日本語](README.ja.html) · **한국어** · [简体中文](README.zh-CN.html) · [繁體中文](README.zh-TW.html) · [ไทย](README.th.html)
 <!-- /LANGS -->
 
-> **상태: 초기 테스트 버전.** 메뉴, 기지, 첫 원정들은 이 모드로 플레이해 보았습니다. 전투 소리와 가장
-> 최근에 추가된 부분(볼의 연속 소리, 받기 보조, 소리 필터)은 아직 플레이어와 함께 조정하지 않았습니다.
 > 무엇이 잘 되고 무엇이 안 되는지 알려 주세요([문제 신고](#reporting-a-problem) 참고).
 
 ## 목차 {#contents}
@@ -322,7 +320,6 @@ MelonLoader가 이미 들어 있으므로 따로 설치할 필요가 없습니�
 - 모드 설정은 게임 자체의 옵션 화면이 아니라 F4에 있습니다.
 - 영어와 스페인어가 아닌 언어로 된 모드 자체의 문구는 아직 원어민의 검토 없이 번역되었습니다. 수정
   제안을 환영합니다. 게임에서 오는 이름(건물, 볼, 적, 강화)은 항상 게임 자체의 번역을 그대로 씁니다.
-- 소리 음량, 반복 속도, 받기 판정 폭은 아직 플레이어와 함께 조정하지 않았습니다.
 
 ## 문제 신고 {#reporting-a-problem}
 

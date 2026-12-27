@@ -12,10 +12,7 @@ langues proposées par le jeu** et suit la langue choisie dans le jeu.
 [English](README.html) · [Español](README.es.html) · **Français** · [Deutsch](README.de.html) · [Italiano](README.it.html) · [Português (Brasil)](README.pt-BR.html) · [Polski](README.pl.html) · [Türkçe](README.tr.html) · [Русский](README.ru.html) · [Українська](README.uk.html) · [日本語](README.ja.html) · [한국어](README.ko.html) · [简体中文](README.zh-CN.html) · [繁體中文](README.zh-TW.html) · [ไทย](README.th.html)
 <!-- /LANGS -->
 
-> **État : première version de test.** Les menus, la base et les premières expéditions ont été joués avec
-> le mod. Les sons de combat et les parties les plus récentes (son continu de la boule, aide au rattrapage,
-> filtres de son) n'ont pas encore été réglés avec des joueurs. Dites-nous ce qui marche et ce qui ne
-> marche pas (voir [Signaler un problème](#reporting-a-problem)).
+> Dites-nous ce qui marche et ce qui ne marche pas (voir [Signaler un problème](#reporting-a-problem)).
 
 ## Sommaire {#contents}
 
@@ -336,8 +333,6 @@ En combat, cliquer le stick droit ouvre la carte du combat ; dans le menu pause,
   relecture par une personne de langue maternelle pour l'instant, le français compris. Les corrections
   sont les bienvenues. Les noms venant du jeu (bâtiments, boules, ennemis, améliorations) viennent
   toujours de la traduction du jeu lui-même.
-- Les volumes des sons, leurs rythmes et la largeur de rattrapage n'ont pas encore été réglés avec des
-  joueurs.
 
 ## Signaler un problème {#reporting-a-problem}
 

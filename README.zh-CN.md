@@ -11,8 +11,7 @@
 [English](README.html) · [Español](README.es.html) · [Français](README.fr.html) · [Deutsch](README.de.html) · [Italiano](README.it.html) · [Português (Brasil)](README.pt-BR.html) · [Polski](README.pl.html) · [Türkçe](README.tr.html) · [Русский](README.ru.html) · [Українська](README.uk.html) · [日本語](README.ja.html) · [한국어](README.ko.html) · **简体中文** · [繁體中文](README.zh-TW.html) · [ไทย](README.th.html)
 <!-- /LANGS -->
 
-> **状态：早期测试版。** 菜单、基地和最初几轮游戏已经用这个模组实际玩过。战斗声音和最新加入的部分（连续的弹珠声音、
-> 接球辅助、声音过滤）还没有和玩家一起调校过。请告诉我们哪些好用、哪些不好用（见[报告问题](#reporting-a-problem)）。
+> 请告诉我们哪些好用、哪些不好用（见[报告问题](#reporting-a-problem)）。
 
 ## 目录 {#contents}
 
@@ -304,7 +303,6 @@ F1 帮助的最后会列出当前设置的按键。
 - 模组设置在 F4 中，不在游戏自己的选项界面里。
 - 除英语和西班牙语外，模组自身在其他语言中的文本是翻译的，尚未经过母语者审校。欢迎指正。游戏中的名称（建筑、弹珠、
   敌人、升级）始终来自游戏自己的翻译。
-- 声音的音量、频率以及接球范围还没有和玩家一起调校过。
 
 ## 报告问题 {#reporting-a-problem}
 

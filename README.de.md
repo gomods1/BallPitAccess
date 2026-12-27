@@ -12,10 +12,7 @@ Der Mod spricht **jede Sprache, die das Spiel anbietet**, und folgt der Sprachei
 [English](README.html) · [Español](README.es.html) · [Français](README.fr.html) · **Deutsch** · [Italiano](README.it.html) · [Português (Brasil)](README.pt-BR.html) · [Polski](README.pl.html) · [Türkçe](README.tr.html) · [Русский](README.ru.html) · [Українська](README.uk.html) · [日本語](README.ja.html) · [한국어](README.ko.html) · [简体中文](README.zh-CN.html) · [繁體中文](README.zh-TW.html) · [ไทย](README.th.html)
 <!-- /LANGS -->
 
-> **Stand: frühe Testversion.** Die Menüs, die Basis und die ersten Durchläufe wurden mit dem Mod gespielt.
-> Die Kampfgeräusche und die neuesten Teile (durchgehendes Ballgeräusch, Fanghilfe, Soundfilter) wurden
-> noch nicht mit Spielern abgestimmt. Bitte melde, was funktioniert und was nicht (siehe
-> [Ein Problem melden](#reporting-a-problem)).
+> Bitte melde, was funktioniert und was nicht (siehe [Ein Problem melden](#reporting-a-problem)).
 
 ## Inhalt {#contents}
 
@@ -339,7 +336,6 @@ Im Kampf öffnet ein Klick auf den rechten Stick die Kampfkarte; im Pausenmenü 
 - Die eigenen Texte des Mods in anderen Sprachen als Englisch und Spanisch wurden übersetzt, ohne dass sie
   bisher von Muttersprachlern geprüft wurden. Korrekturen sind willkommen. Namen aus dem Spiel (Gebäude,
   Bälle, Gegner, Aufwertungen) kommen immer aus der Übersetzung des Spiels selbst.
-- Lautstärken, Wiederholraten und die Fangbreite wurden noch nicht mit Spielern abgestimmt.
 
 ## Ein Problem melden {#reporting-a-problem}
 

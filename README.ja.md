@@ -11,8 +11,6 @@
 [English](README.html) · [Español](README.es.html) · [Français](README.fr.html) · [Deutsch](README.de.html) · [Italiano](README.it.html) · [Português (Brasil)](README.pt-BR.html) · [Polski](README.pl.html) · [Türkçe](README.tr.html) · [Русский](README.ru.html) · [Українська](README.uk.html) · **日本語** · [한국어](README.ko.html) · [简体中文](README.zh-CN.html) · [繁體中文](README.zh-TW.html) · [ไทย](README.th.html)
 <!-- /LANGS -->
 
-> **状態：初期のテスト版です。** メニュー、拠点、最初の数回のランはMODを使ってプレイ済みです。戦闘の音と
-> 最新の部分（ボールの連続音、キャッチアシスト、サウンドフィルター）は、まだプレイヤーと一緒に調整していません。
 > うまく動く点と動かない点をぜひ報告してください（[問題の報告](#reporting-a-problem)を参照）。
 
 ## 目次 {#contents}
@@ -317,7 +315,6 @@ MODのキーはすべて変更できます：[キーの変更](#changing-keys)�
 - MOD設定はF4にあり、ゲーム本来のオプション画面の中にはありません。
 - 英語とスペイン語以外の言語のMOD独自のテキストは、まだネイティブスピーカーによる確認を経ずに翻訳されています。
   訂正を歓迎します。ゲーム由来の名前（建物、ボール、敵、アップグレード）は、常にゲーム自身の翻訳から取得されます。
-- 音量、音の間隔、キャッチの幅は、まだプレイヤーと一緒に調整していません。
 
 ## 問題の報告 {#reporting-a-problem}
 

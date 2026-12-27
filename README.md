@@ -12,9 +12,7 @@ the game offers** and follows the game's language setting.
 **English** · [Español](README.es.html) · [Français](README.fr.html) · [Deutsch](README.de.html) · [Italiano](README.it.html) · [Português (Brasil)](README.pt-BR.html) · [Polski](README.pl.html) · [Türkçe](README.tr.html) · [Русский](README.ru.html) · [Українська](README.uk.html) · [日本語](README.ja.html) · [한국어](README.ko.html) · [简体中文](README.zh-CN.html) · [繁體中文](README.zh-TW.html) · [ไทย](README.th.html)
 <!-- /LANGS -->
 
-> **Status: early test version.** Menus, the base and the first runs have been played with the mod. The
-> battle sounds and the newest parts (continuous ball sound, catch assist, sound filters) have not been
-> tuned with players yet. Please report what works and what does not (see [Reporting a problem](#reporting-a-problem)).
+> Please report what works and what does not (see [Reporting a problem](#reporting-a-problem)).
 
 ## Contents
 
@@ -324,7 +322,6 @@ In a battle, clicking the right stick opens the battle map; on the pause menu, V
 - The mod's own texts in languages other than English and Spanish were translated without a review by a
   native speaker yet. Corrections are welcome. Names from the game (buildings, balls, enemies, upgrades)
   always come from the game's own translation.
-- Sound volumes, rates and the catch width have not been tuned with players yet.
 
 ## Reporting a problem
 

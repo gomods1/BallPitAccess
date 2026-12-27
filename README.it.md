@@ -12,10 +12,7 @@ mod parla **tutte le lingue offerte dal gioco** e segue l'impostazione della lin
 [English](README.html) · [Español](README.es.html) · [Français](README.fr.html) · [Deutsch](README.de.html) · **Italiano** · [Português (Brasil)](README.pt-BR.html) · [Polski](README.pl.html) · [Türkçe](README.tr.html) · [Русский](README.ru.html) · [Українська](README.uk.html) · [日本語](README.ja.html) · [한국어](README.ko.html) · [简体中文](README.zh-CN.html) · [繁體中文](README.zh-TW.html) · [ไทย](README.th.html)
 <!-- /LANGS -->
 
-> **Stato: prima versione di prova.** I menu, la base e le prime spedizioni sono stati giocati con la
-> mod. I suoni di battaglia e le parti più recenti (suono continuo della palla, assistenza alla presa,
-> filtri dei suoni) non sono ancora stati regolati insieme ai giocatori. Segnala cosa funziona e cosa no
-> (vedi [Segnalare un problema](#reporting-a-problem)).
+> Segnala cosa funziona e cosa no (vedi [Segnalare un problema](#reporting-a-problem)).
 
 ## Contenuto {#contents}
 
@@ -338,8 +335,6 @@ In battaglia, premere lo stick destro apre la mappa della battaglia; nel menu di
 - I testi della mod in lingue diverse dall'inglese e dallo spagnolo, italiano compreso, sono stati
   tradotti senza ancora una revisione da parte di un madrelingua. Le correzioni sono benvenute. I nomi
   del gioco (edifici, palle, nemici, potenziamenti) arrivano sempre dalla traduzione ufficiale del gioco.
-- I volumi dei suoni, le frequenze e l'ampiezza della presa non sono ancora stati regolati insieme ai
-  giocatori.
 
 ## Segnalare un problema {#reporting-a-problem}
 

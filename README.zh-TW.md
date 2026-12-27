@@ -11,8 +11,7 @@
 [English](README.html) · [Español](README.es.html) · [Français](README.fr.html) · [Deutsch](README.de.html) · [Italiano](README.it.html) · [Português (Brasil)](README.pt-BR.html) · [Polski](README.pl.html) · [Türkçe](README.tr.html) · [Русский](README.ru.html) · [Українська](README.uk.html) · [日本語](README.ja.html) · [한국어](README.ko.html) · [简体中文](README.zh-CN.html) · **繁體中文** · [ไทย](README.th.html)
 <!-- /LANGS -->
 
-> **狀態：早期測試版。** 選單、基地和最初幾局都已經用這個模組玩過。戰鬥音效和最新的部分（持續的戰球聲、
-> 接球輔助、音效篩選）還沒有和玩家一起調整過。請回報哪些可以用、哪些不行（請見[回報問題](#reporting-a-problem)）。
+> 請回報哪些可以用、哪些不行（請見[回報問題](#reporting-a-problem)）。
 
 ## 目錄 {#contents}
 
@@ -308,7 +307,6 @@ MelonLoader，不需要另外安裝。啟動遊戲；第一次啟動和上面一
 - 模組設定在 F4，不在遊戲本身的選項畫面裡。
 - 除了英文和西班牙文之外，其他語言（包括中文）的模組文字都還沒有經過母語人士審閱。歡迎提供修正。
   遊戲中的名稱（建築、戰球、敵人、升級）一律來自遊戲本身的翻譯。
-- 音效音量、頻率和接球範圍都還沒有和玩家一起調整過。
 
 ## 回報問題 {#reporting-a-problem}
 

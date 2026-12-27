@@ -12,10 +12,7 @@ Versión 0.8.1, para la versión 1.308 del juego, incluido el DLC Bolabilonia Re
 [English](README.html) · **Español** · [Français](README.fr.html) · [Deutsch](README.de.html) · [Italiano](README.it.html) · [Português (Brasil)](README.pt-BR.html) · [Polski](README.pl.html) · [Türkçe](README.tr.html) · [Русский](README.ru.html) · [Українська](README.uk.html) · [日本語](README.ja.html) · [한국어](README.ko.html) · [简体中文](README.zh-CN.html) · [繁體中文](README.zh-TW.html) · [ไทย](README.th.html)
 <!-- /LANGS -->
 
-> **Estado: versión de prueba temprana.** Los menús, la base y las primeras partidas se han jugado con el
-> mod. Los sonidos de combate y las partes más nuevas (sonido continuo de la bola, ayuda para atrapar,
-> filtros de sonido) todavía no se han ajustado con jugadores. Por favor, cuenta qué funciona y qué no
-> (mira [Informar de un problema](#informar-de-un-problema)).
+> Por favor, cuenta qué funciona y qué no (mira [Informar de un problema](#informar-de-un-problema)).
 
 ## Contenido
 
@@ -332,7 +329,6 @@ En combate, pulsar el stick derecho abre el mapa del combate; en el menú de pau
 - Los textos propios del mod en idiomas distintos del inglés y el español se tradujeron sin revisión de
   un hablante nativo todavía. Se agradecen las correcciones. Los nombres del juego (edificios, bolas,
   enemigos, mejoras) siempre vienen de la traducción del propio juego.
-- Los volúmenes, ritmos y el ancho para atrapar todavía no se han ajustado con jugadores.
 
 ## Informar de un problema
 
